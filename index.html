@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ShoeWeb - Simple Shoe Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; }
+        header { background: #222; color: #fff; padding: 1rem; text-align: center; }
+        .container { max-width: 900px; margin: 2rem auto; padding: 1rem; background: #fff; border-radius: 8px; }
+        h1 { margin: 0; }
+        .shoes { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
+        .shoe-card {
+            background: #fafafa;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            width: 220px;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .shoe-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .shoe-card h2 { font-size: 1.1rem; margin: 0.5rem 0; }
+        .shoe-card p { margin: 0.5rem 0; color: #555; }
+        .shoe-card button {
+            background: #222;
+            color: #fff;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 0.5rem;
+        }
+        .shoe-card button:hover { background: #444; }
+        footer { text-align: center; padding: 1rem; color: #888; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ShoeWeb</h1>
+        <p>Your one-stop shop for stylish shoes</p>
+    </header>
+    <div class="container">
+        <div class="shoes">
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-164_6wVEHfI?auto=format&fit=crop&w=400&q=80" alt="Classic Sneakers">
+                <h2>Classic Sneakers</h2>
+                <p>Comfortable and stylish everyday sneakers.</p>
+                <p><strong>$49.99</strong></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-1528701800484-905909a7b7b0?auto=format&fit=crop&w=400&q=80" alt="Running Shoes">
+                <h2>Running Shoes</h2>
+                <p>Lightweight shoes for your daily run.</p>
+                <p><strong>$59.99</strong></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Leather Boots">
+                <h2>Leather Boots</h2>
+                <p>Durable boots for all occasions.</p>
+                <p><strong>$89.99</strong></p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 ShoeWeb. All rights reserved.
+    </footer>
+</body>
+</html></div>
